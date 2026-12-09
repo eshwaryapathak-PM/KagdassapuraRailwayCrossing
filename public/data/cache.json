@@ -15,7 +15,7 @@
         "delayMinutes": 0
       }
     ],
-    "fetchedAt": "2026-12-09T09:31:15Z"
+    "fetchedAt": "2026-12-09T10:01:07Z"
   },
   "stationB": {
     "stationCode": "BLRR",
@@ -23,14 +23,14 @@
       {
         "trainNo": "66585",
         "trainName": "Yesvantpur- Hosur MEMU",
-        "status": "not-started",
+        "status": "upcoming",
         "scheduledDepartureTime": "15:43",
-        "expectedDepartureTime": "2026-12-09T15:43:00+05:30",
+        "expectedDepartureTime": "2026-12-09T15:45:00+05:30",
         "scheduledArrivalTime": "15:42",
-        "expectedArrivalTime": "2026-12-09T15:42:00+05:30",
+        "expectedArrivalTime": "2026-12-09T15:44:00+05:30",
         "source": "YPR",
         "destination": "HSRA",
-        "delayMinutes": 0
+        "delayMinutes": 2
       },
       {
         "trainNo": "66564",
@@ -85,15 +85,15 @@
         "trainName": "SMVT Bengaluru Express",
         "status": "upcoming",
         "scheduledDepartureTime": "19:00",
-        "expectedDepartureTime": "2026-12-09T19:47:00+05:30",
+        "expectedDepartureTime": "2026-12-09T19:21:00+05:30",
         "scheduledArrivalTime": "18:59",
-        "expectedArrivalTime": "2026-12-09T19:46:00+05:30",
+        "expectedArrivalTime": "2026-12-09T19:20:00+05:30",
         "source": "KIK",
         "destination": "SMVB",
-        "delayMinutes": 47
+        "delayMinutes": 21
       }
     ],
-    "fetchedAt": "2026-12-09T09:31:15Z"
+    "fetchedAt": "2026-12-09T10:01:07Z"
   },
-  "generatedAt": "2026-12-09T09:31:15Z"
+  "generatedAt": "2026-12-09T10:01:07Z"
 }
