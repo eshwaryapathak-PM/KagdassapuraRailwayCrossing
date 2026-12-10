@@ -2,23 +2,11 @@
   "stationA": {
     "stationCode": "BYPL",
     "trains": [],
-    "fetchedAt": "2026-12-10T02:31:08Z"
+    "fetchedAt": "2026-12-10T03:01:15Z"
   },
   "stationB": {
     "stationCode": "BLRR",
     "trains": [
-      {
-        "trainNo": "16529",
-        "trainName": "Karaikal Express",
-        "status": "upcoming",
-        "scheduledDepartureTime": "07:49",
-        "expectedDepartureTime": "2026-12-10T08:02:00+05:30",
-        "scheduledArrivalTime": "07:48",
-        "expectedArrivalTime": "2026-12-10T08:01:00+05:30",
-        "source": "SMVB",
-        "destination": "KIK",
-        "delayMinutes": 13
-      },
       {
         "trainNo": "66596",
         "trainName": "Hosur - Yesvantpur MEMU",
@@ -56,7 +44,7 @@
         "delayMinutes": 0
       }
     ],
-    "fetchedAt": "2026-12-10T02:31:08Z"
+    "fetchedAt": "2026-12-10T03:01:15Z"
   },
-  "generatedAt": "2026-12-10T02:31:08Z"
+  "generatedAt": "2026-12-10T03:01:15Z"
 }
