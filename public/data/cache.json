@@ -2,7 +2,7 @@
   "stationA": {
     "stationCode": "BYPL",
     "trains": [],
-    "fetchedAt": "2026-12-10T03:01:15Z"
+    "fetchedAt": "2026-12-10T03:31:09Z"
   },
   "stationB": {
     "stationCode": "BLRR",
@@ -10,26 +10,26 @@
       {
         "trainNo": "66596",
         "trainName": "Hosur - Yesvantpur MEMU",
-        "status": "not-started",
+        "status": "upcoming",
         "scheduledDepartureTime": "09:04",
-        "expectedDepartureTime": "2026-12-10T09:04:00+05:30",
+        "expectedDepartureTime": "2026-12-10T09:11:00+05:30",
         "scheduledArrivalTime": "09:03",
-        "expectedArrivalTime": "2026-12-10T09:03:00+05:30",
+        "expectedArrivalTime": "2026-12-10T09:10:00+05:30",
         "source": "HSRA",
         "destination": "YPR",
-        "delayMinutes": 0
+        "delayMinutes": 7
       },
       {
         "trainNo": "16212",
         "trainName": "Yesvantpur Express",
         "status": "upcoming",
         "scheduledDepartureTime": "09:08",
-        "expectedDepartureTime": "2026-12-10T09:28:00+05:30",
+        "expectedDepartureTime": "2026-12-10T09:47:00+05:30",
         "scheduledArrivalTime": "09:07",
-        "expectedArrivalTime": "2026-12-10T09:27:00+05:30",
+        "expectedArrivalTime": "2026-12-10T09:46:00+05:30",
         "source": "SA",
         "destination": "YPR",
-        "delayMinutes": 20
+        "delayMinutes": 39
       },
       {
         "trainNo": "66563",
@@ -44,7 +44,7 @@
         "delayMinutes": 0
       }
     ],
-    "fetchedAt": "2026-12-10T03:01:15Z"
+    "fetchedAt": "2026-12-10T03:31:09Z"
   },
-  "generatedAt": "2026-12-10T03:01:15Z"
+  "generatedAt": "2026-12-10T03:31:09Z"
 }
