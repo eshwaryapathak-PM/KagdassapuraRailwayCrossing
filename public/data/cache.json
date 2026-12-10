@@ -7,15 +7,15 @@
         "trainName": "SMVT Bengaluru Express",
         "status": "upcoming",
         "scheduledDepartureTime": "19:40",
-        "expectedDepartureTime": "2026-12-10T20:16:00+05:30",
+        "expectedDepartureTime": "2026-12-10T20:14:00+05:30",
         "scheduledArrivalTime": "19:39",
-        "expectedArrivalTime": "2026-12-10T20:15:00+05:30",
+        "expectedArrivalTime": "2026-12-10T20:13:00+05:30",
         "source": "KIK",
         "destination": "SMVB",
-        "delayMinutes": 36
+        "delayMinutes": 34
       }
     ],
-    "fetchedAt": "2026-12-10T13:31:10Z"
+    "fetchedAt": "2026-12-10T14:01:12Z"
   },
   "stationB": {
     "stationCode": "BLRR",
@@ -25,15 +25,15 @@
         "trainName": "SMVT Bengaluru Express",
         "status": "upcoming",
         "scheduledDepartureTime": "19:00",
-        "expectedDepartureTime": "2026-12-10T19:36:00+05:30",
+        "expectedDepartureTime": "2026-12-10T19:34:00+05:30",
         "scheduledArrivalTime": "18:59",
-        "expectedArrivalTime": "2026-12-10T19:35:00+05:30",
+        "expectedArrivalTime": "2026-12-10T19:33:00+05:30",
         "source": "KIK",
         "destination": "SMVB",
-        "delayMinutes": 36
+        "delayMinutes": 34
       }
     ],
-    "fetchedAt": "2026-12-10T13:31:10Z"
+    "fetchedAt": "2026-12-10T14:01:12Z"
   },
-  "generatedAt": "2026-12-10T13:31:10Z"
+  "generatedAt": "2026-12-10T14:01:12Z"
 }
