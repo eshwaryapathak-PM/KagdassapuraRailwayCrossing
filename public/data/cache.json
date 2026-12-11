@@ -2,37 +2,12 @@
   "stationA": {
     "stationCode": "BYPL",
     "trains": [],
-    "fetchedAt": "2026-12-11T04:31:08Z"
+    "fetchedAt": "2026-12-11T05:01:08Z"
   },
   "stationB": {
     "stationCode": "BLRR",
-    "trains": [
-      {
-        "trainNo": "66563",
-        "trainName": "Yesvantpur- Hosur MEMU",
-        "status": "not-started",
-        "scheduledDepartureTime": "11:26",
-        "expectedDepartureTime": "2026-12-11T11:26:00+05:30",
-        "scheduledArrivalTime": "11:25",
-        "expectedArrivalTime": "2026-12-11T11:25:00+05:30",
-        "source": "YPR",
-        "destination": "HSRA",
-        "delayMinutes": 0
-      },
-      {
-        "trainNo": "16212",
-        "trainName": "Yesvantpur Express",
-        "status": "departed",
-        "scheduledDepartureTime": "09:08",
-        "expectedDepartureTime": "2026-12-11T09:47:00+05:30",
-        "scheduledArrivalTime": "09:07",
-        "expectedArrivalTime": "2026-12-11T09:46:00+05:30",
-        "source": "SA",
-        "destination": "YPR",
-        "delayMinutes": 39
-      }
-    ],
-    "fetchedAt": "2026-12-11T04:31:08Z"
+    "trains": [],
+    "fetchedAt": "2026-12-11T05:01:08Z"
   },
-  "generatedAt": "2026-12-11T04:31:08Z"
+  "generatedAt": "2026-12-11T05:01:08Z"
 }
