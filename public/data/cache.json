@@ -3,18 +3,6 @@
     "stationCode": "BYPL",
     "trains": [
       {
-        "trainNo": "66583",
-        "trainName": "KSR Bengaluru - Dharmapuri MEMU",
-        "status": "not-started",
-        "scheduledDepartureTime": "18:45",
-        "expectedDepartureTime": "2026-12-12T18:45:00+05:30",
-        "scheduledArrivalTime": "18:44",
-        "expectedArrivalTime": "2026-12-12T18:44:00+05:30",
-        "source": "SBC",
-        "destination": "DPJ",
-        "delayMinutes": 0
-      },
-      {
         "trainNo": "16530",
         "trainName": "SMVT Bengaluru Express",
         "status": "upcoming",
@@ -27,35 +15,11 @@
         "delayMinutes": 83
       }
     ],
-    "fetchedAt": "2026-12-12T13:01:07Z"
+    "fetchedAt": "2026-12-12T13:31:08Z"
   },
   "stationB": {
     "stationCode": "BLRR",
     "trains": [
-      {
-        "trainNo": "66586",
-        "trainName": "Hosur - Yesvantpur MEMU",
-        "status": "upcoming",
-        "scheduledDepartureTime": "18:19",
-        "expectedDepartureTime": "2026-12-12T18:33:00+05:30",
-        "scheduledArrivalTime": "18:18",
-        "expectedArrivalTime": "2026-12-12T18:32:00+05:30",
-        "source": "HSRA",
-        "destination": "YPR",
-        "delayMinutes": 14
-      },
-      {
-        "trainNo": "66583",
-        "trainName": "KSR Bengaluru - Dharmapuri MEMU",
-        "status": "not-started",
-        "scheduledDepartureTime": "18:55",
-        "expectedDepartureTime": "2026-12-12T18:55:00+05:30",
-        "scheduledArrivalTime": "18:54",
-        "expectedArrivalTime": "2026-12-12T18:54:00+05:30",
-        "source": "SBC",
-        "destination": "DPJ",
-        "delayMinutes": 0
-      },
       {
         "trainNo": "16530",
         "trainName": "SMVT Bengaluru Express",
@@ -69,7 +33,7 @@
         "delayMinutes": 83
       }
     ],
-    "fetchedAt": "2026-12-12T13:01:07Z"
+    "fetchedAt": "2026-12-12T13:31:08Z"
   },
-  "generatedAt": "2026-12-12T13:01:07Z"
+  "generatedAt": "2026-12-12T13:31:08Z"
 }
