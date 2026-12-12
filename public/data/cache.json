@@ -2,7 +2,7 @@
   "stationA": {
     "stationCode": "BYPL",
     "trains": [],
-    "fetchedAt": "2026-12-12T08:01:10Z"
+    "fetchedAt": "2026-12-12T08:31:08Z"
   },
   "stationB": {
     "stationCode": "BLRR",
@@ -44,7 +44,7 @@
         "delayMinutes": 0
       }
     ],
-    "fetchedAt": "2026-12-12T08:01:10Z"
+    "fetchedAt": "2026-12-12T08:31:08Z"
   },
-  "generatedAt": "2026-12-12T08:01:10Z"
+  "generatedAt": "2026-12-12T08:31:08Z"
 }
