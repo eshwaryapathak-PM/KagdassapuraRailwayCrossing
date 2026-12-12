@@ -1,39 +1,62 @@
 {
   "stationA": {
     "stationCode": "BYPL",
-    "trains": [
-      {
-        "trainNo": "16530",
-        "trainName": "SMVT Bengaluru Express",
-        "status": "upcoming",
-        "scheduledDepartureTime": "19:40",
-        "expectedDepartureTime": "2026-12-11T21:21:00+05:30",
-        "scheduledArrivalTime": "19:39",
-        "expectedArrivalTime": "2026-12-11T21:20:00+05:30",
-        "source": "KIK",
-        "destination": "SMVB",
-        "delayMinutes": 101
-      }
-    ],
-    "fetchedAt": "2026-12-11T14:01:10Z"
+    "trains": [],
+    "fetchedAt": "2026-12-12T02:31:09Z"
   },
   "stationB": {
     "stationCode": "BLRR",
     "trains": [
       {
-        "trainNo": "16530",
-        "trainName": "SMVT Bengaluru Express",
+        "trainNo": "16529",
+        "trainName": "Karaikal Express",
         "status": "upcoming",
-        "scheduledDepartureTime": "19:00",
-        "expectedDepartureTime": "2026-12-11T20:41:00+05:30",
-        "scheduledArrivalTime": "18:59",
-        "expectedArrivalTime": "2026-12-11T20:40:00+05:30",
-        "source": "KIK",
-        "destination": "SMVB",
-        "delayMinutes": 101
+        "scheduledDepartureTime": "07:49",
+        "expectedDepartureTime": "2026-12-12T07:57:00+05:30",
+        "scheduledArrivalTime": "07:48",
+        "expectedArrivalTime": "2026-12-12T07:56:00+05:30",
+        "source": "SMVB",
+        "destination": "KIK",
+        "delayMinutes": 8
+      },
+      {
+        "trainNo": "66596",
+        "trainName": "Hosur - Yesvantpur MEMU",
+        "status": "not-started",
+        "scheduledDepartureTime": "09:04",
+        "expectedDepartureTime": "2026-12-12T09:04:00+05:30",
+        "scheduledArrivalTime": "09:03",
+        "expectedArrivalTime": "2026-12-12T09:03:00+05:30",
+        "source": "HSRA",
+        "destination": "YPR",
+        "delayMinutes": 0
+      },
+      {
+        "trainNo": "16212",
+        "trainName": "Yesvantpur Express",
+        "status": "upcoming",
+        "scheduledDepartureTime": "09:08",
+        "expectedDepartureTime": "2026-12-12T09:30:00+05:30",
+        "scheduledArrivalTime": "09:07",
+        "expectedArrivalTime": "2026-12-12T09:29:00+05:30",
+        "source": "SA",
+        "destination": "YPR",
+        "delayMinutes": 22
+      },
+      {
+        "trainNo": "66563",
+        "trainName": "Yesvantpur- Hosur MEMU",
+        "status": "not-started",
+        "scheduledDepartureTime": "11:26",
+        "expectedDepartureTime": "2026-12-12T11:26:00+05:30",
+        "scheduledArrivalTime": "11:25",
+        "expectedArrivalTime": "2026-12-12T11:25:00+05:30",
+        "source": "YPR",
+        "destination": "HSRA",
+        "delayMinutes": 0
       }
     ],
-    "fetchedAt": "2026-12-11T14:01:10Z"
+    "fetchedAt": "2026-12-12T02:31:09Z"
   },
-  "generatedAt": "2026-12-11T14:01:10Z"
+  "generatedAt": "2026-12-12T02:31:09Z"
 }
