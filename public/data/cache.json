@@ -27,7 +27,7 @@
         "delayMinutes": 1
       }
     ],
-    "fetchedAt": "2026-12-12T11:31:13Z"
+    "fetchedAt": "2026-12-12T12:01:07Z"
   },
   "stationB": {
     "stationCode": "BLRR",
@@ -67,21 +67,9 @@
         "source": "KIK",
         "destination": "SMVB",
         "delayMinutes": 1
-      },
-      {
-        "trainNo": "16211",
-        "trainName": "Salem Express",
-        "status": "departed",
-        "scheduledDepartureTime": "16:36",
-        "expectedDepartureTime": "2026-12-12T16:57:00+05:30",
-        "scheduledArrivalTime": "16:35",
-        "expectedArrivalTime": "2026-12-12T16:56:00+05:30",
-        "source": "YPR",
-        "destination": "SA",
-        "delayMinutes": 21
       }
     ],
-    "fetchedAt": "2026-12-12T11:31:13Z"
+    "fetchedAt": "2026-12-12T12:01:07Z"
   },
-  "generatedAt": "2026-12-12T11:31:13Z"
+  "generatedAt": "2026-12-12T12:01:07Z"
 }
