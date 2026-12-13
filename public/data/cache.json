@@ -2,25 +2,12 @@
   "stationA": {
     "stationCode": "BYPL",
     "trains": [],
-    "fetchedAt": "2026-12-13T04:30:15Z"
+    "fetchedAt": "2026-12-13T05:00:15Z"
   },
   "stationB": {
     "stationCode": "BLRR",
-    "trains": [
-      {
-        "trainNo": "16212",
-        "trainName": "Yesvantpur Express",
-        "status": "at-station",
-        "scheduledDepartureTime": "09:08",
-        "expectedDepartureTime": "2026-12-13T09:58:00+05:30",
-        "scheduledArrivalTime": "09:07",
-        "expectedArrivalTime": "2026-12-13T09:57:00+05:30",
-        "source": "SA",
-        "destination": "YPR",
-        "delayMinutes": 50
-      }
-    ],
-    "fetchedAt": "2026-12-13T04:30:15Z"
+    "trains": [],
+    "fetchedAt": "2026-12-13T05:00:15Z"
   },
-  "generatedAt": "2026-12-13T04:30:15Z"
+  "generatedAt": "2026-12-13T05:00:15Z"
 }
