@@ -1,8 +1,21 @@
 {
   "stationA": {
     "stationCode": "BYPL",
-    "trains": [],
-    "fetchedAt": "2026-12-13T02:30:22Z"
+    "trains": [
+      {
+        "trainNo": "66584",
+        "trainName": "Dharmapuri - KSR Bengaluru MEMU",
+        "status": "upcoming",
+        "scheduledDepartureTime": "07:19",
+        "expectedDepartureTime": "2026-12-13T08:32:00+05:30",
+        "scheduledArrivalTime": "07:18",
+        "expectedArrivalTime": "2026-12-13T08:31:00+05:30",
+        "source": "DPJ",
+        "destination": "SBC",
+        "delayMinutes": 73
+      }
+    ],
+    "fetchedAt": "2026-12-13T03:00:13Z"
   },
   "stationB": {
     "stationCode": "BLRR",
@@ -18,9 +31,21 @@
         "source": "SA",
         "destination": "YPR",
         "delayMinutes": 14
+      },
+      {
+        "trainNo": "66584",
+        "trainName": "Dharmapuri - KSR Bengaluru MEMU",
+        "status": "departed",
+        "scheduledDepartureTime": "07:07",
+        "expectedDepartureTime": "2026-12-13T08:20:00+05:30",
+        "scheduledArrivalTime": "07:06",
+        "expectedArrivalTime": "2026-12-13T08:19:00+05:30",
+        "source": "DPJ",
+        "destination": "SBC",
+        "delayMinutes": 73
       }
     ],
-    "fetchedAt": "2026-12-13T02:30:22Z"
+    "fetchedAt": "2026-12-13T03:00:13Z"
   },
-  "generatedAt": "2026-12-13T02:30:22Z"
+  "generatedAt": "2026-12-13T03:00:13Z"
 }
