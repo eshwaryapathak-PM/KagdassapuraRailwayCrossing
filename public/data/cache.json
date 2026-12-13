@@ -1,39 +1,26 @@
 {
   "stationA": {
     "stationCode": "BYPL",
-    "trains": [
-      {
-        "trainNo": "16530",
-        "trainName": "SMVT Bengaluru Express",
-        "status": "upcoming",
-        "scheduledDepartureTime": "19:40",
-        "expectedDepartureTime": "2026-12-12T21:11:00+05:30",
-        "scheduledArrivalTime": "19:39",
-        "expectedArrivalTime": "2026-12-12T21:10:00+05:30",
-        "source": "KIK",
-        "destination": "SMVB",
-        "delayMinutes": 91
-      }
-    ],
-    "fetchedAt": "2026-12-12T14:01:07Z"
+    "trains": [],
+    "fetchedAt": "2026-12-13T02:30:22Z"
   },
   "stationB": {
     "stationCode": "BLRR",
     "trains": [
       {
-        "trainNo": "16530",
-        "trainName": "SMVT Bengaluru Express",
+        "trainNo": "16212",
+        "trainName": "Yesvantpur Express",
         "status": "upcoming",
-        "scheduledDepartureTime": "19:00",
-        "expectedDepartureTime": "2026-12-12T20:31:00+05:30",
-        "scheduledArrivalTime": "18:59",
-        "expectedArrivalTime": "2026-12-12T20:30:00+05:30",
-        "source": "KIK",
-        "destination": "SMVB",
-        "delayMinutes": 91
+        "scheduledDepartureTime": "09:08",
+        "expectedDepartureTime": "2026-12-13T09:22:00+05:30",
+        "scheduledArrivalTime": "09:07",
+        "expectedArrivalTime": "2026-12-13T09:21:00+05:30",
+        "source": "SA",
+        "destination": "YPR",
+        "delayMinutes": 14
       }
     ],
-    "fetchedAt": "2026-12-12T14:01:07Z"
+    "fetchedAt": "2026-12-13T02:30:22Z"
   },
-  "generatedAt": "2026-12-12T14:01:07Z"
+  "generatedAt": "2026-12-13T02:30:22Z"
 }
