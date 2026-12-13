@@ -2,12 +2,12 @@
   "stationA": {
     "stationCode": "BYPL",
     "trains": [],
-    "fetchedAt": "2026-12-13T06:00:13Z"
+    "fetchedAt": "2026-12-13T06:30:14Z"
   },
   "stationB": {
     "stationCode": "BLRR",
     "trains": [],
-    "fetchedAt": "2026-12-13T06:00:13Z"
+    "fetchedAt": "2026-12-13T06:30:14Z"
   },
-  "generatedAt": "2026-12-13T06:00:13Z"
+  "generatedAt": "2026-12-13T06:30:14Z"
 }
