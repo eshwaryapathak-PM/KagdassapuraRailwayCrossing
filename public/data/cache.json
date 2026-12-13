@@ -13,9 +13,21 @@
         "source": "SBC",
         "destination": "DPJ",
         "delayMinutes": 0
+      },
+      {
+        "trainNo": "16530",
+        "trainName": "SMVT Bengaluru Express",
+        "status": "upcoming",
+        "scheduledDepartureTime": "19:40",
+        "expectedDepartureTime": "2026-12-13T20:09:00+05:30",
+        "scheduledArrivalTime": "19:39",
+        "expectedArrivalTime": "2026-12-13T20:08:00+05:30",
+        "source": "KIK",
+        "destination": "SMVB",
+        "delayMinutes": 29
       }
     ],
-    "fetchedAt": "2026-12-13T10:00:13Z"
+    "fetchedAt": "2026-12-13T10:30:17Z"
   },
   "stationB": {
     "stationCode": "BLRR",
@@ -57,7 +69,7 @@
         "delayMinutes": 29
       }
     ],
-    "fetchedAt": "2026-12-13T10:00:13Z"
+    "fetchedAt": "2026-12-13T10:30:17Z"
   },
-  "generatedAt": "2026-12-13T10:00:13Z"
+  "generatedAt": "2026-12-13T10:30:17Z"
 }
