@@ -27,7 +27,7 @@
         "delayMinutes": 9
       }
     ],
-    "fetchedAt": "2026-12-14T12:30:16Z"
+    "fetchedAt": "2026-12-14T13:00:17Z"
   },
   "stationB": {
     "stationCode": "BLRR",
@@ -37,12 +37,12 @@
         "trainName": "Hosur - Yesvantpur MEMU",
         "status": "upcoming",
         "scheduledDepartureTime": "18:19",
-        "expectedDepartureTime": "2026-12-14T18:30:00+05:30",
+        "expectedDepartureTime": "2026-12-14T18:36:00+05:30",
         "scheduledArrivalTime": "18:18",
-        "expectedArrivalTime": "2026-12-14T18:29:00+05:30",
+        "expectedArrivalTime": "2026-12-14T18:35:00+05:30",
         "source": "HSRA",
         "destination": "YPR",
-        "delayMinutes": 11
+        "delayMinutes": 17
       },
       {
         "trainNo": "66583",
@@ -69,7 +69,7 @@
         "delayMinutes": 9
       }
     ],
-    "fetchedAt": "2026-12-14T12:30:16Z"
+    "fetchedAt": "2026-12-14T13:00:17Z"
   },
-  "generatedAt": "2026-12-14T12:30:16Z"
+  "generatedAt": "2026-12-14T13:00:17Z"
 }
