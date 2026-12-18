@@ -7,15 +7,15 @@
         "trainName": "Dharmapuri - KSR Bengaluru MEMU",
         "status": "upcoming",
         "scheduledDepartureTime": "07:19",
-        "expectedDepartureTime": "2026-12-18T08:05:00+05:30",
+        "expectedDepartureTime": "2026-12-18T08:26:00+05:30",
         "scheduledArrivalTime": "07:18",
-        "expectedArrivalTime": "2026-12-18T08:04:00+05:30",
+        "expectedArrivalTime": "2026-12-18T08:25:00+05:30",
         "source": "DPJ",
         "destination": "SBC",
-        "delayMinutes": 46
+        "delayMinutes": 67
       }
     ],
-    "fetchedAt": "2026-12-18T02:30:20Z"
+    "fetchedAt": "2026-12-18T03:00:18Z"
   },
   "stationB": {
     "stationCode": "BLRR",
@@ -25,12 +25,12 @@
         "trainName": "Hosur - Yesvantpur MEMU",
         "status": "not-started",
         "scheduledDepartureTime": "09:04",
-        "expectedDepartureTime": "2026-12-18T09:04:00+05:30",
+        "expectedDepartureTime": "2026-12-18T09:08:00+05:30",
         "scheduledArrivalTime": "09:03",
-        "expectedArrivalTime": "2026-12-18T09:03:00+05:30",
+        "expectedArrivalTime": "2026-12-18T09:07:00+05:30",
         "source": "HSRA",
         "destination": "YPR",
-        "delayMinutes": 0
+        "delayMinutes": 4
       },
       {
         "trainNo": "16212",
@@ -57,7 +57,7 @@
         "delayMinutes": 0
       }
     ],
-    "fetchedAt": "2026-12-18T02:30:20Z"
+    "fetchedAt": "2026-12-18T03:00:18Z"
   },
-  "generatedAt": "2026-12-18T02:30:20Z"
+  "generatedAt": "2026-12-18T03:00:18Z"
 }
